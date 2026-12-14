@@ -70,10 +70,10 @@ Full-stack image-generation platform serving prompt-driven synthesis through an 
 <tr>
 <td width="50%" valign="top">
 
-### 📚 RAG App
-Retrieval-augmented generation system pairing semantic search with LLM reasoning to answer questions over custom document collections.
+### 📚 ContextIQ · Retrieval-Augmented AI Assistant
+A Streamlit assistant that indexes a configured webpage with Ollama embeddings and FAISS, then uses Groq to answer questions and show the retrieved passages.
 
-**Python · LangChain · FAISS · OpenAI · Streamlit**
+**Python · LangChain · Ollama · FAISS · Groq · Streamlit**
 
 [**Repository →**](https://github.com/AnkitPorwal04/RAG_Project)
 
