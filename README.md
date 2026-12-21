@@ -93,6 +93,26 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ---
 
+## 🌐 Open Source Contributions
+
+<table>
+<tr>
+<td valign="top">
+
+### 📐 SyncProof · Snapshot comparison benchmark
+
+Added a reproducible Python benchmark for snapshot comparison time and peak traced Python allocations. Its 1,000-row example detects a missing ID and a duplicate even when totals match.
+
+**Python · Benchmark Engineering · Data Validation** &nbsp;·&nbsp; ✅ **Merged PR #32**
+
+[**View Contribution →**](https://github.com/Christiansada/SyncProof/pull/32) &nbsp;·&nbsp; [**Maintainer Recognition on LinkedIn →**](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
+
+</td>
+</tr>
+</table>
+
+---
+
 ## 🚀 Currently Building
 
 - **Frontier LLM Evaluation** — reproducible, sandboxed harnesses for scoring coding agents
