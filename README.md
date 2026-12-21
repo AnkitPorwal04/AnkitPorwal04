@@ -95,7 +95,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><strong>12 recent upstream merges across 12 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+<p align="center"><strong>13 recent upstream merges across 12 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
 
 > **🏆 Maintainer spotlight: SyncProof**  
 > The maintainer publicly recognised the snapshot comparison benchmark contributed in [PR #32](https://github.com/Christiansada/SyncProof/pull/32). [Read the recognition →](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
