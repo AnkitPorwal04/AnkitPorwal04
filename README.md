@@ -95,17 +95,56 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
+<p align="center"><b>4 recent contributions merged upstream</b><br/>Benchmarks · Data validation · Developer tooling · Build reliability</p>
+
 <table>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-### 📐 SyncProof · Snapshot comparison benchmark
+### 📐 SyncProof
 
-Added a reproducible Python benchmark for snapshot comparison time and peak traced Python allocations. Its 1,000-row example detects a missing ID and a duplicate even when totals match.
+✅ **Merged #32** · `Python`
 
-**Python · Benchmark Engineering · Data Validation** &nbsp;·&nbsp; ✅ **Merged PR #32**
+Reproducible snapshot comparison benchmarks for elapsed time and peak traced Python allocations, including a 1,000-row equal-count missing-ID and duplicate control.
 
-[**View Contribution →**](https://github.com/Christiansada/SyncProof/pull/32) &nbsp;·&nbsp; [**Maintainer Recognition on LinkedIn →**](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
+[**View contribution →**](https://github.com/Christiansada/SyncProof/pull/32)
+
+[**🏆 Maintainer recognition →**](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📅 PromptPrinter
+
+✅ **Merged #569** · `TypeScript`
+
+Hardened Gregorian date validation against impossible month days, including leap-year and century boundaries, with regression tests.
+
+[**View contribution →**](https://github.com/BajKasum/PromptPrinter/pull/569)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎙️ WhisperKey
+
+✅ **Merged #88** · `Python`
+
+Fixed nested Markdown blockquote stripping for read-aloud text while preserving escaped literals, inline code and comparison operators; added regression coverage.
+
+[**View contribution →**](https://github.com/ozkanerbatuhan/whisperkey/pull/88)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛠️ ODEA
+
+✅ **Merged #1376** · `Docker · Shell`
+
+Corrected unversioned build and startup defaults to the valid `0.0.0-dev` fallback while preserving explicit release version overrides.
+
+[**View contribution →**](https://github.com/human-in-command/odea/pull/1376)
 
 </td>
 </tr>
