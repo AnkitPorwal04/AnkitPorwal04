@@ -95,60 +95,15 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><b>4 recent contributions merged upstream</b><br/>Benchmarks · Data validation · Developer tooling · Build reliability</p>
+<p align="center"><strong>4 recent upstream merges across 4 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+> **🏆 Maintainer spotlight: SyncProof**  
+> The maintainer publicly recognised the snapshot comparison benchmark contributed in [PR #32](https://github.com/Christiansada/SyncProof/pull/32). [Read the recognition →](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
 
-### 📐 SyncProof
-
-✅ **Merged #32** · `Python`
-
-Reproducible snapshot comparison benchmarks for elapsed time and peak traced Python allocations, including a 1,000-row equal-count missing-ID and duplicate control.
-
-[**View contribution →**](https://github.com/Christiansada/SyncProof/pull/32)
-
-[**🏆 Maintainer recognition →**](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
-
-</td>
-<td width="50%" valign="top">
-
-### 📅 PromptPrinter
-
-✅ **Merged #569** · `TypeScript`
-
-Hardened Gregorian date validation against impossible month days, including leap-year and century boundaries, with regression tests.
-
-[**View contribution →**](https://github.com/BajKasum/PromptPrinter/pull/569)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎙️ WhisperKey
-
-✅ **Merged #88** · `Python`
-
-Fixed nested Markdown blockquote stripping for read-aloud text while preserving escaped literals, inline code and comparison operators; added regression coverage.
-
-[**View contribution →**](https://github.com/ozkanerbatuhan/whisperkey/pull/88)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛠️ ODEA
-
-✅ **Merged #1376** · `Docker · Shell`
-
-Corrected unversioned build and startup defaults to the valid `0.0.0-dev` fallback while preserving explicit release version overrides.
-
-[**View contribution →**](https://github.com/human-in-command/odea/pull/1376)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/AnkitPorwal04/AnkitPorwal04/blob/main/CONTRIBUTIONS.md"><strong>Explore all contributions →</strong></a><br/>
+  <sub>Browse merged pull requests by year and month, with technical impact and direct source links.</sub>
+</p>
 
 ---
 
