@@ -101,7 +101,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 > The maintainer publicly recognised the snapshot comparison benchmark contributed in [PR #32](https://github.com/Christiansada/SyncProof/pull/32). [Read the recognition →](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
 
 <p align="center">
-  <a href="https://github.com/AnkitPorwal04/AnkitPorwal04/blob/main/CONTRIBUTIONS.md"><strong>Explore all contributions →</strong></a><br/>
+  <a href="https://ankitporwal.is-a.dev/contributions.html"><strong>Explore all contributions →</strong></a><br/>
   <sub>Browse merged pull requests by year and month, with technical impact and direct source links.</sub>
 </p>
 
