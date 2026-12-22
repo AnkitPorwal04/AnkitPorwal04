@@ -95,7 +95,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><strong>32 verified upstream contributions across 23 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+<p align="center"><strong>33 verified upstream contributions across 24 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
 
 ### Selected engineering contributions
 
