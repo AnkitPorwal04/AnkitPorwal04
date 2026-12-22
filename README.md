@@ -95,7 +95,18 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><strong>30 recent upstream merges across 21 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+<p align="center"><strong>31 verified upstream contributions across 22 projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+
+### Selected engineering contributions
+
+| Project & PR | Area | Contribution and technical evidence |
+| --- | --- | --- |
+| [Neo.mjs #24576](https://github.com/neomjs/neo/pull/24576) | JavaScript · UI framework | Fixed custom accordion field mappings for initial render and live data updates. Six focused tests passed; all required upstream checks reported green. |
+| [SyncProof #32](https://github.com/Christiansada/SyncProof/pull/32) | Python · benchmarking | Added reproducible snapshot-comparison benchmarks for execution time and peak memory allocation, with regression coverage. |
+| [Archy #1698](https://github.com/hslee16/Archy/pull/1698) | Python · architecture tooling | Corrected import-linter configuration discovery precedence while preserving explicit configuration. 5,246 tests passed locally. |
+| [Docs RAG MCP #77](https://github.com/Ahmed-Manai/docs-rag-mcp/pull/77) | C# / .NET · document ingestion | Added EPUB 2 NCX chapter-name support; maintainer verified 256 tests and a real Gutenberg book. |
+| [CiteRAG #107](https://github.com/GuiDobelin/citerag/pull/107) · [#108](https://github.com/GuiDobelin/citerag/pull/108) | Python / JavaScript · packaging and reliability | Shipped PEP 561 typing marker and corrected malformed usage/cost display without hiding completed answers. |
+| [WhisperKey #156](https://github.com/ozkanerbatuhan/whisperkey/pull/156) | Python · speech tooling | Made batch transcription cleanup the default while retaining a raw-output option; 264 tests passed per Python version on Windows (3.10–3.14). |
 
 > **🏆 Maintainer spotlight: SyncProof**  
 > The maintainer publicly recognised the snapshot comparison benchmark contributed in [PR #32](https://github.com/Christiansada/SyncProof/pull/32). [Read the recognition →](https://www.linkedin.com/feed/update/urn:li:activity:7540732221284941824/)
