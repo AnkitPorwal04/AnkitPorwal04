@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="854" height="180" viewBox="0 0 854 180" role="img" aria-labelledby="title desc">
+  <title id="title">Ankit Porwal</title>
+  <desc id="desc">Software Engineer · AI Infrastructure &amp; LLM Evaluation</desc>
+  <defs>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset=".5" stop-color="#6c63ff"/>
+      <stop offset="1" stop-color="#9f7aea"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#wave)" opacity=".45" d="M0 0H854V142Q640 100 427 138T0 150Z">
+    <animate attributeName="d" dur="20s" repeatCount="indefinite" values="M0 0H854V142Q640 100 427 138T0 150Z;M0 0H854V126Q640 163 427 130T0 145Z;M0 0H854V142Q640 100 427 138T0 150Z"/>
+  </path>
+  <path fill="url(#wave)" d="M0 0H854V120Q640 150 427 120T0 128Z">
+    <animate attributeName="d" dur="20s" repeatCount="indefinite" values="M0 0H854V120Q640 150 427 120T0 128Z;M0 0H854V140Q640 102 427 120T0 140Z;M0 0H854V120Q640 150 427 120T0 128Z"/>
+  </path>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="427" y="69" font-size="52" font-weight="700">Ankit Porwal</text>
+    <text x="427" y="102" font-size="16" font-weight="600">Software Engineer · AI Infrastructure &amp; LLM Evaluation</text>
+  </g>
+</svg>

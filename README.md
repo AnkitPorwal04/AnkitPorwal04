@@ -1,6 +1,6 @@
 <!-- ⚡ Animated wave banner + typing intro (single block = tight spacing) -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:6C63FF,100:9f7aea&height=180&section=header&text=Ankit%20Porwal&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%C2%B7%20AI%20Infrastructure%20%26%20LLM%20Evaluation&descSize=16&descAlignY=55&stroke=00000000" alt="header banner"/>
+  <img width="100%" src="./profile-header.svg" alt="Ankit Porwal · Software Engineer · AI Infrastructure &amp; LLM Evaluation"/>
   <a href="https://github.com/AnkitPorwal04">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=9F7AEA&center=true&vCenter=true&width=600&height=40&lines=LLM+Evaluation+%E2%9A%96%EF%B8%8F;Agentic+Coding+Systems+%F0%9F%A4%96;Benchmark+Engineering+%F0%9F%93%90;AI+Infrastructure+%F0%9F%8F%97%EF%B8%8F;Open-source+AI+Tooling+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
   </a>
