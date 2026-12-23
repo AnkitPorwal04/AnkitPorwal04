@@ -95,7 +95,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><strong>41 historical upstream merges across 30 projects (40 retained, 1 later reverted)</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+<p align="center"><strong>40+ upstream PRs merged across 30+ projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
 
 ### Selected engineering contributions
 
@@ -106,7 +106,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 | [Archy #1698](https://github.com/hslee16/Archy/pull/1698) | Python · architecture tooling | Corrected import-linter configuration discovery precedence while preserving explicit configuration. 5,246 tests passed locally. |
 | [Docs RAG MCP #77](https://github.com/Ahmed-Manai/docs-rag-mcp/pull/77) | C# / .NET · document ingestion | Added EPUB 2 NCX chapter-name support; maintainer verified 256 tests and a real Gutenberg book. |
 | [CiteRAG #107](https://github.com/GuiDobelin/citerag/pull/107) · [#108](https://github.com/GuiDobelin/citerag/pull/108) | Python / JavaScript · packaging and reliability | Shipped PEP 561 typing marker and corrected malformed usage/cost display without hiding completed answers. |
-| [Paper Plane #31](https://github.com/RoggerFabri/paper-plane/pull/31) | JavaScript · gamepad input | Standard controller support was merged then [reverted](https://github.com/RoggerFabri/paper-plane/pull/35) pending physical hardware verification; follow-up code fixes prepared. |
+| [Paper Plane #31](https://github.com/RoggerFabri/paper-plane/pull/31) | JavaScript · gamepad input | Standard controller support was merged; the implementation is no longer in main pending physical hardware validation. Updated fork passes 171 tests, lint, build and simulated input checks. |
 | [WhisperKey #156](https://github.com/ozkanerbatuhan/whisperkey/pull/156) | Python · speech tooling | Made batch transcription cleanup the default while retaining a raw-output option; 264 tests passed per Python version on Windows (3.10–3.14). |
 
 > **🏆 Maintainer spotlight: SyncProof**  
