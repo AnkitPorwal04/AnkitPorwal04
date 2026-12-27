@@ -141,11 +141,34 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AnkitPorwal04&bg_color=1a1b27&color=c9d1d9&line=6C63FF&point=9f7aea&hide_border=true&radius=10&custom_title=Contribution%20Activity" alt="activity graph" width="80%"/>
+  <img src="https://ankitporwal04.github.io/github-stats-dashboard/assets/activity.svg" alt="Contribution activity during the last 30 days" width="100%"/>
 </div>
 
 <p align="center">
   <a href="https://ankitporwal04.github.io/github-stats-dashboard/"><b>Full interactive dashboard →</b></a>
+</p>
+
+---
+
+## 🏆 GitHub Achievements & Trophies
+
+<div align="center">
+  <a href="https://github.com/AnkitPorwal04?achievement=pull-shark&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-silver-0643f87ac9fd.png" width="76" alt="Pull Shark · Silver (×3)" title="Pull Shark · Silver (×3)"/></a>
+  <a href="https://github.com/AnkitPorwal04?achievement=yolo&amp;tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="76" alt="YOLO" title="YOLO"/></a>
+  <a href="https://github.com/AnkitPorwal04?achievement=public-sponsor&amp;tab=achievements"><img src="https://github.githubassets.com/assets/public-sponsor-default-9fa68986b057.png" width="76" alt="Public Sponsor" title="Public Sponsor"/></a>
+  <a href="https://github.com/AnkitPorwal04?achievement=starstruck&amp;tab=achievements"><img src="https://github.githubassets.com/assets/starstruck-default-b6610abad518.png" width="76" alt="Starstruck" title="Starstruck"/></a>
+  <a href="https://github.com/AnkitPorwal04?achievement=pair-extraordinaire&amp;tab=achievements"><img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="76" alt="Pair Extraordinaire" title="Pair Extraordinaire"/></a>
+  <a href="https://github.com/AnkitPorwal04?achievement=quickdraw&amp;tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="76" alt="Quickdraw" title="Quickdraw"/></a>
+</div>
+
+<p align="center">
+  <strong>Pull Shark (Silver ×3)</strong> &nbsp;·&nbsp; YOLO &nbsp;·&nbsp; Public Sponsor<br/>
+  Starstruck &nbsp;·&nbsp; Pair Extraordinaire &nbsp;·&nbsp; Quickdraw<br/>
+  <a href="https://github.com/AnkitPorwal04?tab=achievements"><sub>View official GitHub achievements →</sub></a>
+</p>
+
+<p align="center">
+  <strong>Open-source milestones:</strong> 100+ sprint PRs submitted &nbsp;·&nbsp; 70+ upstream PRs merged across 30+ projects
 </p>
 
 ---
