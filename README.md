@@ -188,6 +188,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 I occasionally write about applied AI and engineering on [**Medium →**](https://medium.com/@porwalankit04)
 
+- [Same Embeddings, Different Search Results: Why RAG Benchmarks Need Deterministic Retrieval](https://medium.com/@porwalankit04/same-embeddings-different-search-results-why-rag-benchmarks-need-deterministic-retrieval-a332f3726503)
 - [130 Billion Tokens at the Edge of Infinity](https://medium.com/@porwalankit04/130-billion-tokens-at-the-edge-of-infinity-77effca236a2)
 - [Your Coding Agent Isn’t Solving the Bug. It’s Downloading the Answer.](https://medium.com/@porwalankit04/your-coding-agent-isnt-solving-the-bug-it-s-downloading-the-answer-b2f286f0e8fb)
 - [How Generative AI Is Changing Creative Work](https://medium.com/@porwalankit04/how-generative-ai-is-changing-creative-work-18286c2a87f7)
