@@ -95,7 +95,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 
 ## 🌐 Open Source Contributions
 
-<p align="center"><strong>70+ upstream PRs merged across 30+ projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
+<p align="center"><strong>80+ upstream PRs merged across 30+ projects</strong><br/>Benchmarks &nbsp;·&nbsp; Data validation &nbsp;·&nbsp; Developer tooling &nbsp;·&nbsp; Build reliability</p>
 
 ### Selected engineering contributions
 
@@ -168,7 +168,7 @@ Real-time driver-monitoring system using computer vision to detect drowsiness, b
 </p>
 
 <p align="center">
-  <strong>Open-source milestones:</strong> 100+ sprint PRs submitted &nbsp;·&nbsp; 70+ upstream PRs merged across 30+ projects
+  <strong>Open-source milestones:</strong> 100+ sprint PRs submitted &nbsp;·&nbsp; 80+ upstream PRs merged across 30+ projects
 </p>
 
 ---
